@@ -1,0 +1,10 @@
+generate a spring boot service that talks to a postgresql database and provides an api to access the database:
+
+the service has the following environment variables:
+ - PORT: The port the service listens on
+ - DB_URL: The url of the DB the service accesses
+ - DB_PORT: The port of the DB the service accesses
+ - DB_USER: The user used to access the DB
+ - DB_PW: The password used to access the DB
+
+

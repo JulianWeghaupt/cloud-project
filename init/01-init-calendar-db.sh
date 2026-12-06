@@ -18,8 +18,10 @@ CREATE TABLE IF NOT EXISTS "user" (
 
 CREATE TABLE IF NOT EXISTS event (
     id SERIAL PRIMARY KEY,
-    date DATE NOT NULL,
-    event_id UUID NOT NULL DEFAULT gen_random_uuid()
+    event_id UUID NOT NULL DEFAULT gen_random_uuid(),
+    event_name VARCHAR(255) NOT NULL,
+    event_description VARCHAR(255) NOT NULL,
+    date DATE NOT NULL
 );
 
 CREATE TABLE IF NOT EXISTS user_lists (

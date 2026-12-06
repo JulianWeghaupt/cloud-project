@@ -19,8 +19,11 @@ WITH new_users AS (
     RETURNING id
 ),
 new_event AS (
-    INSERT INTO event (date)
-    VALUES ('2027-04-22')
+    INSERT INTO event (event_name, event_description, date)
+    VALUES
+	('Welcome Party Jane',
+	'We welcome our newest member Jane!', 
+	'2027-04-22')
     RETURNING id
 )
 INSERT INTO user_lists (event_id, userid)
